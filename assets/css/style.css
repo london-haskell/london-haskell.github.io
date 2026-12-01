@@ -72,6 +72,7 @@ h1 {
       gap: 1rem;
       .avatar {
         height: 3.6rem;
+        width: 3.6rem;
         border-radius: 50%;
       }
       .links {
