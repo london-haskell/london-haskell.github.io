@@ -59,6 +59,68 @@ ul {
   padding-inline-start: 1em;
 }
 
+#events {
+  ul, ol {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .event-list {
+    margin-left:2.5rem;
+  }
+  .event {
+    position: relative;
+    padding: 0 0 1.6rem 1.4rem;
+  }
+  .event::before {
+    content: "";
+    position: absolute;
+    z-index: 1;
+    top: 0;
+    left: -0.5rem;
+    box-sizing: border-box;
+    width: 1rem;
+    height: 1rem;
+    border: 0.2rem solid black;
+    border-radius: 0.5rem;
+    background: white;
+  }
+  .event:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    top: 0.5rem;
+    bottom: -0.5rem;
+    left: -0.15rem;
+    width: 0.3rem;
+    background-color: #000099;
+  }
+  h3 {
+    margin: 0 0 0.2rem;
+    font-size: 1.1rem;
+    line-height: 1rem;
+  }
+  .dotted {
+    font-size: smaller;
+  }
+  .dotted > li {
+    display: inline;
+    white-space: nowrap;
+  }
+  .dotted > li:not(:first-child):before {
+    content: "\2022 ";
+    margin: 0 0.5em 0 0.4em;
+  }
+  .talk-name {
+    font-family: "P22 Johnston Underground", sans-serif;
+  }
+  .talks {
+    margin-top: 0.5rem;
+  }
+  .talks > li {
+    margin-top:  0.4rem;
+  }
+}
+
 #events > ul {
   padding-inline-start: 2em;
 }
