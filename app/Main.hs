@@ -8,6 +8,8 @@ import AddQRCode (addQRCode)
 import Data.Function ((&))
 import Data.Monoid (Ap(..))
 
+import BetterMetadataField (metadataField')
+
 extractTitleLocation :: String -> String
 extractTitleLocation =T.unpack . T.intercalate "-". drop 3 . T.splitOn "-" .  T.pack
 
@@ -44,7 +46,7 @@ main = hakyll $ do
                             ((urlField "url"
                                 <> dateField "date" "%B, %Y"
                                 <> locationField
-                                <> metadataField
+                                <> metadataField'
                             ) :: Context String) 
                             (recentFirst =<< loadAllSnapshots ("events/*.md" .&&. hasNoVersion) "rendered")
                 organiserCtx = defaultContext

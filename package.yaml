@@ -43,6 +43,7 @@ dependencies:
 - vector
 - directory
 - process
+- aeson
 
 ghc-options:
 - -Wall
