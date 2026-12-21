@@ -55,6 +55,14 @@ h1 {
   white-space: nowrap;
 }
 
+ul {
+  padding-inline-start: 1em;
+}
+
+#events > ul {
+  padding-inline-start: 2em;
+}
+
 #organisers {
   font-family: "P22 Johnston Underground";
   > ul {
