@@ -63,6 +63,11 @@ ul {
   padding-inline-start: 2em;
 }
 
+.talk-links {
+  font-size: smaller;
+  vertical-align: super;
+}
+
 #organisers {
   font-family: "P22 Johnston Underground";
   > ul {
