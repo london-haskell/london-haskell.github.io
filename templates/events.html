@@ -2,20 +2,47 @@
     <h2>Events</h2>
     <ul>
      $for(events)$
-        <li>
-            $date$ @ 
+        <li class="event">
+            <h3>
+                $date$ @ 
                 $if(location-page)$
                     <a href="$location-page$">$location$</a>
                 $else$
                     $location$
                 $endif$
-            <ul>
-                $if(sponsor-name)$
-                 <li><a href="$sponsor-page$">Sponsored by $sponsor-name$</a></li>
-                $endif$
+            </h3>
+            
+            <ul class="dotted">
                 <li><a href="$url$">Introductory Slides</a></li>
                 <li><a href="$event-page$">Event Page</a></li>
             </ul>
+            $if(sponsor-name)$
+                <ul class="dotted">
+                  <li><a href="$sponsor-page$">Sponsored by $sponsor-name$</a></li>
+                </ul>
+            $endif$
+            $if(talks)$ 
+                <ul class="talks">
+                    $for(talks)$ 
+                        <li><span class="talk-name">$name$</span> 
+                            <ul class="dotted">
+                                <li>$if(presenter-page)$ 
+                                    <a href="$presenter-page$">$presenter$</a>
+                                  $else$
+                                    $presenter$
+                                  $endif$
+                                </li>
+                                $if(youtube)$ 
+                                  <li><a href="$youtube$">YouTube</a></li>
+                                $endif$
+                                $if(slides)$ 
+                                  <li><a href="$slides$">Slides</a></li>
+                                $endif$
+                            </ul>
+                        </li>
+                    $endfor$
+                </ul>
+            $endif$
         </li>
      $endfor$
     </ul>

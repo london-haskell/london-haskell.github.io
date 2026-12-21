@@ -38,6 +38,7 @@ library
   ghc-options: -Wall -Wcompat -Widentities -Wincomplete-record-updates -Wincomplete-uni-patterns -Wmissing-export-lists -Wmissing-home-modules -Wpartial-fields -Wredundant-constraints
   build-depends:
       JuicyPixels
+    , aeson
     , base >=4.7 && <5
     , containers
     , directory
@@ -62,6 +63,7 @@ library
 executable london-haskell-intro-exe
   main-is: Main.hs
   other-modules:
+      BetterMetadataField
       Paths_london_haskell_intro
   autogen-modules:
       Paths_london_haskell_intro
@@ -72,6 +74,7 @@ executable london-haskell-intro-exe
   ghc-options: -Wall -Wcompat -Widentities -Wincomplete-record-updates -Wincomplete-uni-patterns -Wmissing-export-lists -Wmissing-home-modules -Wpartial-fields -Wredundant-constraints -threaded -rtsopts -with-rtsopts=-N
   build-depends:
       JuicyPixels
+    , aeson
     , base >=4.7 && <5
     , containers
     , directory
