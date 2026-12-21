@@ -9,7 +9,7 @@ talks:
     presenter-page: https://doscienceto.it/
     youtube: https://youtu.be/O3ISxXXZnMM
     slides: https://doscienceto.it/cad-talk-london/
-  - name: Past, Present and Future of the Haskell Language Report 
+  - name: Lazy Streams with Constant-Time Access  
     presenter: Andrew Lelechenko
     youtube: https://youtu.be/lBTujbvJ8Dc
 #display-notes: true
