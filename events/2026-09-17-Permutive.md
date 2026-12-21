@@ -5,8 +5,16 @@ embed-css: true
 #display-notes: true
 event-page: https://luma.com/70s76zly
 location-page: https://permutive.com/
+talks:
+  - name: Learn to Rel8 
+    presenter: Teo Camarasu
+    presenter-page: https://informal.codes/
+    youtube: https://youtu.be/2jU20MjQb08
+  - name: Past, Present and Future of the Haskell Language Report 
+    presenter: David Binder
+    presenter-page: https://binderdavid.github.io/
+    youtube: https://youtu.be/VjLHGSkUlxU
 ---
-
 
 # London Haskell
 

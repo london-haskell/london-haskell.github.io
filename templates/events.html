@@ -15,6 +15,28 @@
                 $endif$
                 <li><a href="$url$">Introductory Slides</a></li>
                 <li><a href="$event-page$">Event Page</a></li>
+                $if(talks)$ 
+                <li>Talks:<ul>
+                    $for(talks)$ 
+                     <li><b>$name$</b> 
+                        <ul>
+                        <li>by $if(presenter-page)$ 
+                            <a href="$presenter-page$">$presenter$</a>
+                          $else$
+                            $presenter$
+                          $endif$
+                        </li>
+                        $if(youtube)$ 
+                            <li><a href="$youtube$">YouTube</a></li>
+                        $endif$
+                        $if(slides)$ 
+                            <li><a href="$slides$">Slides</a></li>
+                        $endif$
+                        </ul>
+                     </li>
+                    $endfor$
+                </ul>
+                $endif$
             </ul>
         </li>
      $endfor$
