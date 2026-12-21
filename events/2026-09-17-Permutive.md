@@ -10,6 +10,7 @@ talks:
     presenter: Teo Camarasu
     presenter-page: https://informal.codes/
     youtube: https://youtu.be/2jU20MjQb08
+    slides: https://informal.codes/talks/london1/
   - name: Past, Present and Future of the Haskell Language Report 
     presenter: David Binder
     presenter-page: https://binderdavid.github.io/
